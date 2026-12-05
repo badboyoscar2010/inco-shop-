@@ -103,11 +103,7 @@ export default function InfinityCosmicShop() {
   const totalPrice = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-black via-purple-950 to-blue-950 p-6">
-      <div className="flex flex-col items-center justify-center gap-4 py-10">
-        <img src="/cat.svg" alt="hacked cat" className="w-56 h-56 rounded-3xl shadow-[0_0_60px_rgba(255,159,28,0.7)] border-4 border-yellow-300" />
-        <p className="text-5xl font-black text-yellow-300 drop-shadow-[0_0_20px_rgba(255,200,0,0.9)] tracking-wider">
-          YOU HAVE BEEN HACKED
+    
         </p>
       </div>
       {notification && (
