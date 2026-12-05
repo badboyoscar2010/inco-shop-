@@ -103,9 +103,6 @@ export default function InfinityCosmicShop() {
   const totalPrice = cart.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
   return (
-    
-        </p>
-      </div>
       {notification && (
         <div className="fixed top-8 left-1/2 transform -translate-x-1/2 bg-gradient-to-r from-green-400 to-emerald-500 text-white px-10 py-5 rounded-2xl shadow-2xl z-50 animate-bounce text-2xl font-extrabold">
           {notification}
